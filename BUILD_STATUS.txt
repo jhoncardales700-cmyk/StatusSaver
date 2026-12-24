@@ -1,0 +1,7 @@
+Status Saver – build report
+
+Project source: created
+Android SDK: not installed in the authoring environment
+Gradle executable: not installed in the authoring environment
+APK build: not run; no APK is claimed as compiled or tested
+Target: Android 10+ (API 29+)
